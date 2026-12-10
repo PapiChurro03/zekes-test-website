@@ -1,337 +1,256 @@
-index.html
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zeke's Demo - Professional Demolition Services in Southwest Florida</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeke's Demo | Demolition in Southwest Florida</title>
+<meta name="description" content="Zeke's Demo provides home tear-downs, storm damage cleanup, lanai and pool removal, and site clearing in Lee, Collier and Charlotte counties, Florida.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap">
+<style>
+:root{
+  --navy:#0B2530; --navy-2:#12404F; --line:#2E6070;
+  --orange:#FF6B2C; --orange-text:#B8400F;
+  --bg:#EEF0EC; --card:#FFFFFF; --border:#CBD3D0;
+  --muted:#3F5158; --soft:#C4D3D8;
+  --display:'Barlow Condensed','Arial Narrow',sans-serif;
+  --body:'Barlow',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--navy);font-family:var(--body);font-size:18px;line-height:1.55}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+h1,h2,h3,p{margin:0}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.display{font-family:var(--display);font-weight:800;text-transform:uppercase;line-height:1}
+.h2{font-size:clamp(40px,5vw,56px)}
+.stripe{height:16px;background:repeating-linear-gradient(-45deg,var(--orange) 0 18px,var(--navy) 18px 36px)}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:15px 28px;border-radius:4px}
+.btn-orange{background:var(--orange);color:var(--navy)}
+.btn-navy{background:var(--navy);color:#fff}
+.row{display:flex;flex-wrap:wrap;gap:48px}
+.row>*{min-width:0}
 
-        body {
-            font-family: 'Arial', sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
+/* header */
+header{background:var(--navy);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-top:16px;padding-bottom:16px}
+.logo{font-family:var(--display);font-weight:800;font-size:32px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;line-height:1}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;font-size:16px;font-weight:500}
+nav a{text-decoration:none;padding:10px 0}
+nav a.call{background:var(--orange);color:var(--navy);font-weight:600;padding:12px 20px;border-radius:4px}
 
-        header {
-            background: linear-gradient(135deg, #1a1a1a 0%, #4a4a4a 100%);
-            color: white;
-            padding: 1rem 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.3);
-        }
+/* hero */
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{padding-top:72px;padding-bottom:88px;align-items:center}
+.hero-copy{flex:1.6 1 520px;display:flex;flex-direction:column;gap:28px}
+.hero-copy .eyebrow{color:var(--orange)}
+.hero h1{font-size:clamp(48px,6.4vw,80px);line-height:.98;text-wrap:balance}
+.hero p{max-width:560px;font-size:20px;color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+.cta .btn{font-size:18px}
+.cta a.phone{font-weight:600;font-size:20px;text-decoration:none;padding:12px 0}
+.areas{flex:1 1 340px;background:var(--navy-2);border-radius:6px;padding:32px;display:flex;flex-direction:column;gap:22px}
+.areas h2{font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:.04em;text-transform:uppercase}
+.area{padding-top:18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.area b{font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--orange)}
+.area span{color:#E4ECEE}
+.areas .note{font-size:16px;color:#A9BDC4}
 
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
+/* sections */
+section.pad{padding:88px 0}
+.head{display:flex;flex-direction:column;gap:12px;max-width:680px;margin-bottom:48px}
+.head .eyebrow{color:var(--orange-text)}
+.grid{display:flex;flex-wrap:wrap;gap:20px}
+.card{flex:1 1 340px;min-width:0;background:var(--card);border:1px solid var(--border);border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.card h3{font-family:var(--display);font-weight:700;font-size:28px;text-transform:uppercase}
+.card p{color:var(--muted)}
 
-        .logo {
-            font-size: 1.5rem;
-            font-weight: bold;
-            color: #ff6b35;
-        }
+/* storm */
+.storm{background:var(--orange);color:var(--navy)}
+.storm .wrap{padding-top:80px;padding-bottom:80px;align-items:flex-start}
+.storm-copy{flex:1.3 1 440px;display:flex;flex-direction:column;gap:20px}
+.storm h2{font-size:clamp(40px,5vw,60px)}
+.storm p{max-width:560px}
+.checklist{flex:1 1 320px;background:var(--navy);color:#fff;border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.checklist h3{font-family:var(--display);font-weight:700;font-size:26px;letter-spacing:.04em;text-transform:uppercase}
+.checklist div{padding-top:10px;border-top:1px solid var(--line);color:#E4ECEE}
 
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 2rem;
-        }
+/* process */
+.steps{display:flex;flex-wrap:wrap;gap:20px}
+.step{flex:1 1 240px;min-width:0;padding-top:20px;border-top:4px solid var(--navy);display:flex;flex-direction:column;gap:10px}
+.step .n{font-family:var(--display);font-weight:800;font-size:48px;line-height:1;color:var(--orange-text)}
+.step h3{font-family:var(--display);font-weight:700;font-size:26px;text-transform:uppercase}
+.step p{color:var(--muted)}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
+/* about */
+.about{background:var(--navy);color:#fff}
+.about .wrap{padding-top:88px;padding-bottom:88px;align-items:center}
+.about-copy{flex:1.3 1 440px;display:flex;flex-direction:column;gap:20px}
+.about-copy .eyebrow{color:var(--orange)}
+.about-copy p{max-width:560px;color:var(--soft)}
+.stats{flex:1 1 320px;display:flex;flex-wrap:wrap;gap:16px}
+.stat{flex:1 1 140px;background:var(--navy-2);border-radius:6px;padding:24px}
+.stat b{display:block;font-family:var(--display);font-weight:800;font-size:56px;line-height:1;color:var(--orange)}
+.stat span{color:var(--soft)}
 
-        nav a:hover {
-            color: #ff6b35;
-        }
+/* contact */
+.contact .wrap{padding-top:88px;padding-bottom:88px;align-items:flex-start}
+.contact-copy{flex:1.2 1 440px;display:flex;flex-direction:column;gap:24px}
+.contact-copy .eyebrow{color:var(--orange-text)}
+.label{font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.bigphone{font-family:var(--display);font-weight:800;font-size:clamp(40px,6vw,64px);line-height:1;text-decoration:none;display:block}
+.email{font-size:24px;font-weight:600;overflow-wrap:anywhere}
+.info{flex:1 1 320px;background:var(--card);border:1px solid var(--border);border-radius:6px;padding:28px;display:flex;flex-direction:column;gap:14px}
+.info h3{font-family:var(--display);font-weight:700;font-size:26px;letter-spacing:.04em;text-transform:uppercase}
+.info div{padding-top:10px;border-top:1px solid var(--border);color:var(--muted)}
 
-        .hero {
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect fill="%23333" width="1200" height="600"/><text x="50%" y="50%" font-size="120" fill="%23555" text-anchor="middle" dominant-baseline="middle">🏗️</text></svg>');
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            text-align: center;
-            color: white;
-            margin-top: 60px;
-        }
+footer{background:var(--navy);color:#A9BDC4}
+footer .stripe{height:12px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;padding-top:32px;padding-bottom:32px;font-size:15px}
 
-        .hero-content h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
-        }
-
-        .hero-content p {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
-            text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 1rem 2rem;
-            background: #ff6b35;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-size: 1.1rem;
-            transition: background 0.3s, transform 0.3s;
-        }
-
-        .btn:hover {
-            background: #e55a2b;
-            transform: translateY(-3px);
-        }
-
-        section {
-            padding: 4rem 2rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        h2 {
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-            text-align: center;
-            color: #1a1a1a;
-        }
-
-        .services {
-            background: #f4f4f4;
-        }
-
-        .service-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .service-card {
-            background: white;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .service-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
-        }
-
-        .service-card h3 {
-            color: #ff6b35;
-            margin-bottom: 1rem;
-            font-size: 1.5rem;
-        }
-
-        .about {
-            background: white;
-        }
-
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 3rem;
-            align-items: center;
-        }
-
-        .about-text p {
-            margin-bottom: 1rem;
-            line-height: 1.8;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            text-align: center;
-            margin-top: 2rem;
-        }
-
-        .stat h3 {
-            font-size: 3rem;
-            color: #ff6b35;
-            margin-bottom: 0.5rem;
-        }
-
-        .contact {
-            background: #1a1a1a;
-            color: white;
-        }
-
-        .contact h2 {
-            color: white;
-        }
-
-        .contact-info {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-            margin-top: 2rem;
-        }
-
-        .contact-item {
-            text-align: center;
-            padding: 2rem;
-            background: #2a2a2a;
-            border-radius: 8px;
-        }
-
-        .contact-item h3 {
-            color: #ff6b35;
-            margin-bottom: 1rem;
-        }
-
-        footer {
-            background: #0a0a0a;
-            color: white;
-            text-align: center;
-            padding: 2rem;
-        }
-
-        @media (max-width: 768px) {
-            .hero-content h1 {
-                font-size: 2rem;
-            }
-
-            .hero-content p {
-                font-size: 1rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-            }
-
-            nav ul {
-                gap: 1rem;
-            }
-
-            .stats {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
+@media (max-width:600px){
+  body{font-size:17px}
+  .hero .wrap{padding-top:48px;padding-bottom:56px}
+  section.pad,.about .wrap,.contact .wrap{padding-top:56px;padding-bottom:56px}
+  .storm .wrap{padding-top:56px;padding-bottom:56px}
+  .row{gap:32px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">Zeke's Demo</div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div>
-                <h1>Professional Demolition Services</h1>
-                <p>Serving Southwest Florida with Excellence Since 2021</p>
-                <a href="#contact" class="btn">Get a Free Quote</a>
-            </div>
-        </div>
-    </section>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Zeke's Demo</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#storm">Storm damage</a>
+      <a href="#process">How it works</a>
+      <a href="#about">About</a>
+      <a class="call" href="tel:+12392531005">(239) 253-1005</a>
+    </nav>
+  </div>
+</header>
 
-    <section id="services" class="services">
-        <h2>Our Services</h2>
-        <div class="service-grid">
-            <div class="service-card">
-                <h3>🏢 Commercial Demolition</h3>
-                <p>Complete demolition services for commercial buildings, retail spaces, and industrial facilities. We handle projects of all sizes with precision and safety.</p>
-            </div>
-            <div class="service-card">
-                <h3>🏠 Residential Demolition</h3>
-                <p>Safe and efficient demolition of homes, garages, and other residential structures. We ensure minimal disruption to surrounding properties.</p>
-            </div>
-            <div class="service-card">
-                <h3>🏗️ Selective Demolition</h3>
-                <p>Interior demolition and structural removal services for renovation projects. Precise work that preserves what you want to keep.</p>
-            </div>
-            <div class="service-card">
-                <h3>♻️ Recycling & Disposal</h3>
-                <p>Environmentally responsible debris removal and material recycling. We dispose of all materials according to local regulations.</p>
-            </div>
-            <div class="service-card">
-                <h3>🚜 Site Clearing</h3>
-                <p>Complete site preparation services including land clearing, grading, and debris removal for your next construction project.</p>
-            </div>
-            <div class="service-card">
-                <h3>🔨 Concrete Removal</h3>
-                <p>Expert removal of concrete structures, foundations, driveways, and parking lots using specialized equipment and techniques.</p>
-            </div>
-        </div>
-    </section>
+<main id="top">
+<section class="hero">
+  <div class="wrap row">
+    <div class="hero-copy">
+      <div class="eyebrow">Demolition in Lee, Collier and Charlotte counties</div>
+      <h1 class="display">We take it down.<br>You build it back.</h1>
+      <p>Zeke's Demo handles home tear-downs, lanai and pool removal, storm-damaged structures and site clearing, from Naples to Punta Gorda.</p>
+      <div class="cta">
+        <a class="btn btn-orange" href="#contact">Get a free quote</a>
+        <a class="phone" href="tel:+12392531005">or call (239) 253-1005</a>
+      </div>
+    </div>
+    <aside class="areas" aria-labelledby="areas-h">
+      <h2 id="areas-h">Where we work</h2>
+      <div class="area"><b>Lee County</b><span>Fort Myers, Cape Coral, Bonita Springs, Estero, Lehigh Acres</span></div>
+      <div class="area"><b>Collier County</b><span>Naples, Marco Island, Immokalee</span></div>
+      <div class="area"><b>Charlotte County</b><span>Punta Gorda, Port Charlotte</span></div>
+      <p class="note">Not on the list? Call us. We will tell you if we can get to you.</p>
+    </aside>
+  </div>
+</section>
+<div class="stripe" aria-hidden="true"></div>
 
-    <section id="about" class="about">
-        <h2>About Zeke's Demo</h2>
-        <div class="about-content">
-            <div class="about-text">
-                <p>Gulf Coast Demolition has been Southwest Florida's trusted demolition contractor for over 18 years. Based in the heart of SWFL, we serve communities from Naples to Fort Myers, Cape Coral, and throughout Lee and Collier Counties.</p>
-                <p>Our experienced team specializes in both commercial and residential demolition projects, combining cutting-edge equipment with industry-leading safety practices. We're fully licensed, insured, and committed to completing every project on time and within budget.</p>
-                <p>We understand the unique challenges of working in Southwest Florida, from hurricane preparedness to environmental regulations. Our local expertise ensures your project is handled with the care and professionalism it deserves.</p>
-            </div>
-            <div class="stats">
-                <div class="stat">
-                    <h3>500+</h3>
-                    <p>Projects Completed</p>
-                </div>
-                <div class="stat">
-                    <h3>4+</h3>
-                    <p>Years Experience</p>
-                </div>
-                <div class="stat">
-                    <h3>100%</h3>
-                    <p>Safety Record</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<section id="services" class="pad">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">What we take down</div>
+      <h2 class="display h2">Jobs we do across the Gulf Coast</h2>
+    </div>
+    <div class="grid">
+      <article class="card"><h3>Home tear-downs</h3><p>Complete removal of older block and frame homes, down to the slab or including it, so the lot is ready for new construction.</p></article>
+      <article class="card"><h3>Storm-damaged structures</h3><p>Homes, roofs, sheds and carports damaged by hurricanes or flooding, taken down safely and hauled away.</p></article>
+      <article class="card"><h3>Lanai and pool cage removal</h3><p>Bent, damaged or outdated screen enclosures, lanai roofs and pool cages removed and hauled off.</p></article>
+      <article class="card"><h3>Pool demolition</h3><p>Full or partial pool removal, with the shell broken up or filled to the requirements of your city or county.</p></article>
+      <article class="card"><h3>Commercial and interior demo</h3><p>Strip-outs for retail, restaurant and office spaces: drywall, ceilings, flooring and non-load-bearing walls.</p></article>
+      <article class="card"><h3>Concrete and site clearing</h3><p>Driveways, patios, slabs and parking lots broken out, plus brush and debris cleared so building can start.</p></article>
+    </div>
+  </div>
+</section>
 
-    <section id="contact" class="contact">
-        <h2>Contact Us</h2>
-        <p style="text-align: center; margin-bottom: 2rem;">Ready to start your project? Get in touch with us today for a free consultation and quote.</p>
-        <div class="contact-info">
-            <div class="contact-item">
-                <h3>📞 Phone</h3>
-                <p>(239) 253-1005</p>
-            </div>
-            <div class="contact-item">
-                <h3>📧 Email</h3>
-                <p>zekesdemollc@gmail.com</p>
-            </div>
-            <div class="contact-item">
-                <h3>📍 Location</h3>
-                <p>Serving All of</p>
-                <p>Southwest Florida</p>
-            </div>
-        </div>
-    </section>
+<section id="storm" class="storm">
+  <div class="wrap row">
+    <div class="storm-copy">
+      <div class="eyebrow">Hurricane season runs June 1 to November 30</div>
+      <h2 class="display">Storm damage, cleared and hauled</h2>
+      <p>After a storm, a damaged structure is a hazard. We look at the site, take down what is unsafe and haul the debris so you can start repairs or rebuild. Need an itemized invoice for your insurance claim? Just ask.</p>
+      <div><a class="btn btn-navy" href="tel:+12392531005">Call (239) 253-1005</a></div>
+    </div>
+    <div class="checklist">
+      <h3>Have this ready when you call</h3>
+      <div>The property address</div>
+      <div>What is damaged: house, roof, lanai, shed, fence</div>
+      <div>Whether power and water are still on</div>
+      <div>Photos, if you have them</div>
+    </div>
+  </div>
+</section>
 
-    <footer>
-        <p>&copy; 2025 Zeke's Demo. All rights reserved. | Licensed & Insured | Serving Southwest Florida</p>
-    </footer>
+<section id="process" class="pad">
+  <div class="wrap">
+    <div class="head">
+      <div class="eyebrow">How it works</div>
+      <h2 class="display h2">From first call to clean lot</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Free site visit</h3><p>We walk the property, check access and talk through exactly what is coming down.</p></div>
+      <div class="step"><div class="n">2</div><h3>Quote and permits</h3><p>You get a written quote. We coordinate the demolition permit and asbestos survey your city or county requires.</p></div>
+      <div class="step"><div class="n">3</div><h3>Utilities confirmed off</h3><p>Electric, water, gas and sewer are confirmed disconnected before any equipment moves in.</p></div>
+      <div class="step"><div class="n">4</div><h3>Demo and haul-off</h3><p>We take it down, haul away the debris and leave the lot clean and ready for what is next.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap row">
+    <div class="about-copy">
+      <div class="eyebrow">About Zeke's Demo</div>
+      <h2 class="display h2">Local crew. Working here since 2021.</h2>
+      <p>Zeke's Demo is based in Southwest Florida and has been taking down buildings here since 2021. We plan every job around the sandy soil, the summer afternoon storms and the permit rules of each city and county we work in.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>2021</b><span>Year founded</span></div>
+      <div class="stat"><b>4+</b><span>Years in business</span></div>
+      <div class="stat"><b>3</b><span>Counties served</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap row">
+    <div class="contact-copy">
+      <div class="eyebrow">Contact</div>
+      <h2 class="display h2">Get a free quote</h2>
+      <div><div class="label">Call or text</div><a class="bigphone" href="tel:+12392531005">(239) 253-1005</a></div>
+      <div><div class="label">Email</div><a class="email" href="mailto:zekesdemollc@gmail.com">zekesdemollc@gmail.com</a></div>
+      <p style="color:var(--muted)">Serving Lee, Collier and Charlotte counties.</p>
+    </div>
+    <div class="info">
+      <h3>To price your job, tell us</h3>
+      <div>The job address and city</div>
+      <div>What needs to come down</div>
+      <div>Rough size, such as square feet or number of stories</div>
+      <div>Photos, if you can send them</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="stripe" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>&copy; 2026 Zeke's Demo. Serving Southwest Florida.</div>
+    <div>Licensed and insured. [ADD LICENSE NUMBER]</div>
+  </div>
+</footer>
+
 </body>
 </html>
